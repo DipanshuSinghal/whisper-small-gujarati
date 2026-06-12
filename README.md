@@ -11,9 +11,9 @@ Global speech models often experience phonetic hallucinations when processing re
 | Model Variant | Evaluation Dataset | Test Word Error Rate (WER) | Performance Status |
 | :--- | :--- | :--- | :--- |
 | **OpenAI Whisper-Small (Base)** | Google FLEURS (`gu_in`) | 117.76% | Unusable / Heavy Hallucinations |
-| **Our Fine-Tuned Model (1k steps)** | Google FLEURS (`gu_in`) | **49.49%** | **Highly Functional / Deployed** |
+| **Our Fine-Tuned Model (1k steps)** | Google FLEURS (`gu_in`) | **45.45%** | **Highly Functional / Deployed** |
 
-*Note: While the aggregate batch WER across the diverse test set is 49.49%, individual clean speech samples achieve error rates as low as **25.00% (75% token accuracy)**.*
+*Note: While the aggregate batch WER across the diverse test set is 45.45%, individual clean speech samples achieve error rates as low as **25.00% (75% token accuracy)**.*
 
 ---
 
