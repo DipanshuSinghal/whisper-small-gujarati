@@ -1,0 +1,15 @@
+
+env/
+venv/
+__pycache__/
+
+
+checkpoint-1000/
+whisper-small-gujarati-final/
+*.safetensors
+*.bin
+
+
+temp_*.wav
+temp_*.mp3
+temp_received.wav
